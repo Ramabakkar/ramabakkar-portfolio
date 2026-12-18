@@ -1,0 +1,973 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Rama Bakkar — Software Engineering, Arduino, Robotics, Digital Media and Graphic Design.">
+
+    <title>Rama Bakkar | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Floating Flowers -->
+    <div class="floating-flowers" aria-hidden="true">
+        <span class="flower f1">✿</span>
+        <span class="flower f2">❀</span>
+        <span class="flower f3">✧</span>
+        <span class="flower f4">✿</span>
+        <span class="flower f5">❀</span>
+        <span class="flower f6">✧</span>
+    </div>
+
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a class="logo" href="#home">
+                rama<span>.</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#about" data-i18n="navAbout">من أنا</a>
+                <a href="#projects" data-i18n="navProjects">مشاريعي</a>
+                <a href="#skills" data-i18n="navSkills">مهاراتي</a>
+                <a href="#experience" data-i18n="navExperience">خبراتي</a>
+                <a href="#education" data-i18n="navEducation">تعليمي</a>
+
+            </div>
+
+            <div class="language-switch" aria-label="Choose language">
+
+                <button id="arBtn" class="active" type="button">
+                    عربي
+                </button>
+
+                <span>/</span>
+
+                <button id="enBtn" type="button">
+                    EN
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero container" id="home">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow" data-i18n="heroEyebrow">
+                    مرحباً، أنا راما بكّار
+                </p>
+
+                <h1 data-i18n="heroTitle">
+                    أصنع أثراً يجمع<br>
+                    <em>التقنية والإبداع.</em>
+                </h1>
+
+                <p class="hero-role" data-i18n="heroRole">
+                    طالبة هندسة برمجيات
+                    <span>·</span>
+                    مدرّبة برمجة وروبوتات
+                    <span>·</span>
+                    صانعة محتوى رقمي
+                </p>
+
+                <p class="hero-description" data-i18n="heroDescription">
+                    أؤمن بأن التكنولوجيا ليست مجرد أدوات وأكواد برمجية،
+                    بل وسيلة للتعليم والتمكين وصناعة الأثر.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a class="btn btn-primary"
+                       href="#projects"
+                       data-i18n="heroButton">
+                        اكتشف أعمالي
+                    </a>
+
+                </div>
+
+                <div class="location-line">
+
+                    <span class="location-dot"></span>
+
+                    <span data-i18n="location">
+                        حمص، سوريا
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero Visual -->
+            <div class="hero-visual" aria-label="Decorative monogram illustration">
+
+                <div class="visual-orbit orbit-a"></div>
+                <div class="visual-orbit orbit-b"></div>
+
+                <div class="monogram-card">
+
+                    <span class="monogram-flower">✿</span>
+
+                    <span class="monogram">R</span>
+
+                    <span class="monogram-caption">
+                        CREATIVITY · TECHNOLOGY
+                    </span>
+
+                    <span class="monogram-small">
+                        Rama Bakkar
+                    </span>
+
+                </div>
+
+                <span class="floating-label label-one" data-i18n="visualLabelOne">
+                    إبداع
+                </span>
+
+                <span class="floating-label label-two" data-i18n="visualLabelTwo">
+                    تقنية
+                </span>
+
+                <span class="visual-spark spark-one">✧</span>
+                <span class="visual-spark spark-two">✦</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Quick Facts -->
+        <section class="quick-facts">
+
+            <div class="container facts-grid">
+
+                <div>
+                    <strong>80+</strong>
+                    <span data-i18n="factOne">طفلاً في التدريب</span>
+                </div>
+
+                <div>
+                    <strong>10+</strong>
+                    <span data-i18n="factTwo">مشاريع تقنية</span>
+                </div>
+
+                <div>
+                    <strong>4</strong>
+                    <span data-i18n="factThree">مجالات تجمعها خبرتي</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About -->
+        <section class="section container" id="about">
+
+            <div class="section-heading">
+
+                <p class="eyebrow" data-i18n="aboutEyebrow">
+                    نبذة عني
+                </p>
+
+                <h2 data-i18n="aboutTitle">
+                    التقنية مساحة للتعلّم<br>
+                    وصناعة الفرص.
+                </h2>
+
+            </div>
+
+            <div class="about-body">
+
+                <p data-i18n="aboutTextOne">
+                    أنا طالبة هندسة برمجيات في المعهد التقاني للحاسوب
+                    بجامعة حمص، ولدي خلفية أكاديمية في علوم الحاسوب
+                    من الجامعة اللبنانية، إلى جانب دبلوم في الإعلام الرقمي.
+                </p>
+
+                <p data-i18n="aboutTextTwo">
+                    أجمع بين تطوير المشاريع البرمجية، وتدريب الأطفال
+                    والناشئة على البرمجة والروبوتات، وصناعة المحتوى
+                    والتصميم الجرافيكي، إلى جانب العمل التطوعي والقيادة الطلابية.
+                </p>
+
+                <p data-i18n="aboutTextThree">
+                    أسعى إلى توظيف التقنية والتعليم والإعلام في مبادرات
+                    ومشاريع مبتكرة تسهم في تمكين الأجيال القادمة
+                    وتعزيز الثقافة الرقمية.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects -->
+        <section class="section section-soft" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <p class="eyebrow" data-i18n="projectsEyebrow">
+                        أعمال مختارة
+                    </p>
+
+                    <h2 data-i18n="projectsTitle">
+                        مشاريع وتجارب تقنية
+                    </h2>
+
+                    <p class="section-intro" data-i18n="projectsIntro">
+                        نماذج من المشاريع التي ساهمت في تطوير خبرتي العملية والتحليلية.
+                    </p>
+
+                </div>
+
+
+                <div class="project-grid">
+
+
+                    <!-- Project 01 -->
+                    <article class="project-card">
+
+                        <div class="project-number">01</div>
+
+                        <span class="project-type">
+                            WEB DEVELOPMENT
+                        </span>
+
+                        <h3 data-i18n="projectBtTitle">
+                            BT Kids
+                        </h3>
+
+                        <p data-i18n="projectBt">
+                            منصة تعريفية وإدارية لدورات تعليم البرمجة للأطفال،
+                            تتيح استعراض الدورات والتسجيل وإدارة بياناتها.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>PHP</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>SQL</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 02 -->
+                    <article class="project-card">
+
+                        <div class="project-number">02</div>
+
+                        <span class="project-type">
+                            DATABASE DESIGN
+                        </span>
+
+                        <h3 data-i18n="hospitalTitle">
+                            Hospital Database
+                        </h3>
+
+                        <p data-i18n="projectHospital">
+                            تصميم وتنفيذ قاعدة بيانات لإدارة بيانات مستشفى،
+                            مع تنظيم الجداول والعلاقات والقيود والاستعلامات.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>PostgreSQL</span>
+                            <span>SQL</span>
+                            <span>ER Modeling</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 03 -->
+                    <article class="project-card">
+
+                        <div class="project-number">03</div>
+
+                        <span class="project-type">
+                            SYSTEMS ANALYSIS
+                        </span>
+
+                        <h3 data-i18n="transportTitle">
+                            Public Transportation System
+                        </h3>
+
+                        <p data-i18n="projectTransport">
+                            إعداد دراسة تحليلية لنظام مقترح لإدارة وتتبع
+                            المواصلات العامة، تشمل فهم الاحتياجات والعمليات والمتطلبات.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>Analysis</span>
+                            <span>Requirements</span>
+                            <span>System Design</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 04: Li-Fi -->
+                    <article class="project-card">
+
+                        <div class="project-number">04</div>
+
+                        <span class="project-type">
+                            ARDUINO · COMMUNICATION
+                        </span>
+
+                        <h3 data-i18n="lifiTitle">
+                            Li-Fi Communication System
+                        </h3>
+
+                        <p data-i18n="lifiDesc">
+                            نظام اتصال ينقل البيانات باستخدام الضوء؛
+                            حيث يرسل LED البيانات بإشارات ضوئية سريعة،
+                            ويستقبلها حساس ضوئي.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>Arduino</span>
+                            <span>LED</span>
+                            <span>Photodiode</span>
+                            <span>LDR</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 05: Smart Cane -->
+                    <article class="project-card">
+
+                        <div class="project-number">05</div>
+
+                        <span class="project-type">
+                            ARDUINO · ASSISTIVE TECHNOLOGY
+                        </span>
+
+                        <h3 data-i18n="caneTitle">
+                            Smart Cane
+                        </h3>
+
+                        <p data-i18n="caneDesc">
+                            عصا ذكية تساعد الأشخاص ذوي الإعاقة البصرية
+                            على اكتشاف العوائق المحيطة وإرسال تنبيهات
+                            صوتية أو اهتزازية عند اقترابها.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>Arduino</span>
+                            <span>HC-SR04</span>
+                            <span>Buzzer</span>
+                            <span>Vibration Motor</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 06: Fire Fighting Robot -->
+                    <article class="project-card">
+
+                        <div class="project-number">06</div>
+
+                        <span class="project-type">
+                            ARDUINO · ROBOTICS
+                        </span>
+
+                        <h3 data-i18n="fireTitle">
+                            Fire Fighting Robot
+                        </h3>
+
+                        <p data-i18n="fireDesc">
+                            روبوت يستخدم حساسات اللهب لاكتشاف الحرائق،
+                            ويتحرك لتشغيل نظام إطفاء مصغّر،
+                            مع إمكانية تجنب العوائق.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>Arduino</span>
+                            <span>Flame Sensor</span>
+                            <span>Ultrasonic</span>
+                            <span>L298N</span>
+                            <span>Water Pump</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 07: Smart Home -->
+                    <article class="project-card">
+
+                        <div class="project-number">07</div>
+
+                        <span class="project-type">
+                            ARDUINO · SMART SYSTEMS
+                        </span>
+
+                        <h3 data-i18n="smartHomeTitle">
+                            Smart Home
+                        </h3>
+
+                        <p data-i18n="smartHomeDesc">
+                            نموذج منزل ذكي يتيح التحكم بالإضاءة والأجهزة
+                            ومراقبة البيئة المحيطة باستخدام الحساسات
+                            والاتصال اللاسلكي.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>Arduino</span>
+                            <span>PIR</span>
+                            <span>LDR</span>
+                            <span>DHT11</span>
+                            <span>Relay</span>
+                            <span>Bluetooth / Wi-Fi</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 08: COVID Robot -->
+                    <article class="project-card">
+
+                        <div class="project-number">08</div>
+
+                        <span class="project-type">
+                            ARDUINO · HEALTHCARE
+                        </span>
+
+                        <h3 data-i18n="medicalRobotTitle">
+                            COVID-19 Medical Assistant Robot
+                        </h3>
+
+                        <p data-i18n="medicalRobotDesc">
+                            روبوت طُوّر خلال جائحة كورونا للمساعدة
+                            في قياس درجة الحرارة والنبض وضغط الدم عن بُعد،
+                            بهدف تقليل التواصل المباشر مع المرضى.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>Arduino</span>
+                            <span>Temperature Sensor</span>
+                            <span>Pulse Sensor</span>
+                            <span>Blood Pressure Module</span>
+                            <span>LCD</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 09: Visual Identities -->
+                    <article class="project-card">
+
+                        <div class="project-number">09</div>
+
+                        <span class="project-type">
+                            DIGITAL BRANDING
+                        </span>
+
+                        <h3 data-i18n="brandingTitle">
+                            Visual Identities
+                        </h3>
+
+                        <p data-i18n="projectBranding">
+                            تصميم هويات بصرية متعددة، وتطوير عناصر
+                            بصرية تعكس شخصية المشاريع ورسالتها.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>Branding</span>
+                            <span>Graphic Design</span>
+                            <span>Visual Content</span>
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+                <p class="portfolio-note" data-i18n="portfolioNote">
+                    يمكن إضافة صور وروابط ونماذج حقيقية لكل مشروع لاحقاً.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills -->
+        <section class="section container" id="skills">
+
+            <div class="section-heading">
+
+                <p class="eyebrow" data-i18n="skillsEyebrow">
+                    مجالات العمل
+                </p>
+
+                <h2 data-i18n="skillsTitle">
+                    مهارات تجمع بين<br>
+                    التقنية والإبداع.
+                </h2>
+
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <span class="skill-index">01</span>
+                    <h3 data-i18n="skillProgramming">تطوير البرمجيات</h3>
+                    <p>Python · PHP · C++ · HTML · CSS</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-index">02</span>
+                    <h3 data-i18n="skillDatabase">قواعد البيانات</h3>
+                    <p>SQL · PostgreSQL · Database Design · ER Modeling</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-index">03</span>
+                    <h3 data-i18n="skillRobotics">الروبوتات والأنظمة المدمجة</h3>
+                    <p>Arduino · LEGO WeDo · LEGO Mindstorms EV3 · MIT App Inventor · Scratch</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-index">04</span>
+                    <h3 data-i18n="skillDesign">التصميم والإعلام الرقمي</h3>
+                    <p data-i18n="skillDesignText">
+                        التصميم الجرافيكي · تصميم الهويات البصرية · صناعة المحتوى الرقمي
+                    </p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-index">05</span>
+                    <h3 data-i18n="skillPeople">مهارات قيادية وتعليمية</h3>
+                    <p data-i18n="skillPeopleText">
+                        التدريب · التواصل · العمل الجماعي · تنظيم الفعاليات · إدارة المهام
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Experience -->
+        <section class="section section-soft" id="experience">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <p class="eyebrow" data-i18n="experienceEyebrow">
+                        المسيرة المهنية والمجتمعية
+                    </p>
+
+                    <h2 data-i18n="experienceTitle">
+                        خبرات ومشاركات
+                    </h2>
+
+                </div>
+
+
+                <div class="timeline">
+
+
+                    <article class="timeline-item">
+
+                        <span class="timeline-dot"></span>
+
+                        <div>
+
+                            <p class="timeline-category" data-i18n="expTrainingCategory">
+                                التدريب التقني
+                            </p>
+
+                            <h3 data-i18n="expTrainingTitle">
+                                Coding & Robotics Instructor
+                            </h3>
+
+                            <p data-i18n="expTrainingText">
+                                تقديم ورشات للأطفال في البرمجة والروبوتات،
+                                باستخدام Scratch وLEGO WeDo وLEGO Mindstorms EV3،
+                                ضمن تجارب تدريبية في سوريا ولبنان.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="timeline-item">
+
+                        <span class="timeline-dot"></span>
+
+                        <div>
+
+                            <p class="timeline-category" data-i18n="expFrenchCategory">
+                                التدريب اللغوي
+                            </p>
+
+                            <h3 data-i18n="expFrenchTitle">
+                                مدرّبة لغة فرنسية
+                            </h3>
+
+                            <p data-i18n="expFrenchText">
+                                تقديم دورات في اللغة الفرنسية للطلاب
+                                ومساعدتهم على تطوير مهاراتهم اللغوية.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="timeline-item">
+
+                        <span class="timeline-dot"></span>
+
+                        <div>
+
+                            <p class="timeline-category" data-i18n="expSAICCategory">
+                                العمل التطوعي
+                            </p>
+
+                            <h3 data-i18n="expSAICTitle">
+                                متطوعة – مجتمع الذكاء الاصطناعي السوري SAIC
+                            </h3>
+
+                            <p data-i18n="expSAICText">
+                                التطوع ضمن مجتمع الذكاء الاصطناعي السوري
+                                SAIC والمشاركة في أنشطته ومبادراته.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="timeline-item">
+
+                        <span class="timeline-dot"></span>
+
+                        <div>
+
+                            <p class="timeline-category" data-i18n="expMishkatCategory">
+                                العمل المجتمعي
+                            </p>
+
+                            <h3 data-i18n="expMishkatTitle">
+                                فريق مشكاة – مديرية الثقافة
+                            </h3>
+
+                            <p data-i18n="expMishkatText">
+                                المشاركة في الأنشطة الثقافية والمجتمعية،
+                                وتدريب البرمجة في نادي صناع الأثر،
+                                والمساهمة في تنظيم الفعاليات.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="timeline-item">
+
+                        <span class="timeline-dot"></span>
+
+                        <div>
+
+                            <p class="timeline-category" data-i18n="expLeadershipCategory">
+                                القيادة الطلابية
+                            </p>
+
+                            <h3 data-i18n="expLeadershipTitle">
+                                رئيسة مكتب التدريب والتأهيل
+                            </h3>
+
+                            <p data-i18n="expLeadershipText">
+                                العمل ضمن الهيئة الطلابية في المعهد التقاني
+                                للحاسوب بجامعة حمص، والمساهمة في المبادرات
+                                والأنشطة الطلابية.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="timeline-item">
+
+                        <span class="timeline-dot"></span>
+
+                        <div>
+
+                            <p class="timeline-category" data-i18n="expContentCategory">
+                                صناعة المحتوى
+                            </p>
+
+                            <h3 data-i18n="expContentTitle">
+                                Content Writer & Creator – اتحاد تكوين
+                            </h3>
+
+                            <p data-i18n="expContentText">
+                                التطوع في كتابة المحتوى وتحضيره وصناعته
+                                ضمن فريق اتحاد تكوين في تركيا.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="timeline-item">
+
+                        <span class="timeline-dot"></span>
+
+                        <div>
+
+                            <p class="timeline-category" data-i18n="expEventsCategory">
+                                المؤتمرات والفعاليات
+                            </p>
+
+                            <h3 data-i18n="expEventsTitle">
+                                المشاركة في المؤتمرات والفعاليات
+                            </h3>
+
+                            <p data-i18n="expEventsText">
+                                المشاركة في مؤتمر تجمع الشباب السوري
+                                ومؤتمر Start Up لريادة الأعمال،
+                                وفعالية وجهتك الأكاديمية.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="timeline-item">
+
+                        <span class="timeline-dot"></span>
+
+                        <div>
+
+                            <p class="timeline-category" data-i18n="expTechEventsCategory">
+                                التنسيق التقني
+                            </p>
+
+                            <h3 data-i18n="expTechEventsTitle">
+                                التنسيق التقني للفعاليات
+                            </h3>
+
+                            <p data-i18n="expTechEventsText">
+                                متابعة العرض التقديمي والصوت والإضاءة
+                                والتنسيق بينها خلال حفل الختام.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Education -->
+        <section class="section container" id="education">
+
+            <div class="section-heading">
+
+                <p class="eyebrow" data-i18n="educationEyebrow">
+                    التعليم والتأهيل
+                </p>
+
+                <h2 data-i18n="educationTitle">
+                    رحلة تعلّم مستمرة
+                </h2>
+
+            </div>
+
+
+            <div class="education-grid">
+
+
+                <article class="education-card">
+
+                    <span>01</span>
+
+                    <h3 data-i18n="eduSoftware">
+                        هندسة البرمجيات
+                    </h3>
+
+                    <p data-i18n="eduSoftwarePlace">
+                        المعهد التقاني للحاسوب – جامعة حمص
+                    </p>
+
+                    <small data-i18n="currentlyStudying">
+                        قيد الدراسة
+                    </small>
+
+                </article>
+
+
+                <article class="education-card">
+
+                    <span>02</span>
+
+                    <h3 data-i18n="eduCS">
+                        علوم الحاسوب
+                    </h3>
+
+                    <p data-i18n="eduCSPlace">
+                        الجامعة اللبنانية
+                    </p>
+
+                    <small data-i18n="twoYears">
+                        سنتان دراسيتان
+                    </small>
+
+                </article>
+
+
+                <article class="education-card">
+
+                    <span>03</span>
+
+                    <h3 data-i18n="eduMedia">
+                        دبلوم الإعلام الرقمي
+                    </h3>
+
+                    <p data-i18n="eduMediaPlace">
+                        الإعلام الرقمي وصناعة المحتوى
+                    </p>
+
+                </article>
+
+
+                <article class="education-card">
+
+                    <span>04</span>
+
+                    <h3 data-i18n="eduGenerations">
+                        دبلوم هندسة الأجيال
+                    </h3>
+
+                    <p data-i18n="eduGenerationsPlace">
+                        أكاديمية هندسة الأجيال
+                    </p>
+
+                    <small data-i18n="currentlyStudying">
+                        قيد الدراسة
+                    </small>
+
+                </article>
+
+
+            </div>
+
+
+            <!-- Certificates -->
+            <div class="certificates">
+
+                <h3 data-i18n="certTitle">
+                    الشهادات والدورات
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Arduino Trainer Preparation —
+                        المعهد العالمي للتطوير والتدريب، بيروت
+                    </li>
+
+                    <li>
+                        Programming Trainer Preparation —
+                        معهد عكار العلمي
+                    </li>
+
+                    <li>
+                        Arduino — DOT Lebanon
+                    </li>
+
+                    <li>
+                        MIT App Inventor — DOT Lebanon
+                    </li>
+
+                    <li>
+                        Computer Hardware and Software — Coursera
+                    </li>
+
+                    <li>
+                        Data, Security, and Privacy —
+                        University of California, Irvine / Coursera
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <a class="logo" href="#home">
+                rama<span>.</span>
+            </a>
+
+            <span>
+                © <span id="year"></span> Rama Bakkar
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
